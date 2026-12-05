@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:38:42.144Z",
+  "generatedAt": "2026-12-05T01:03:57.288Z",
   "owner": {
     "login": "tbdavid2019",
     "id": 56015064,
@@ -27,24 +27,24 @@
     "archivedRepoCount": 0
   },
   "totals": {
-    "stars": 228,
+    "stars": 229,
     "forks": 61,
-    "watchers": 228,
+    "watchers": 229,
     "openIssues": 29,
-    "sizeKB": 2991160,
-    "latestPushAt": "2026-12-03T09:43:04.000Z"
+    "sizeKB": 2994181,
+    "latestPushAt": "2026-12-04T12:30:57.000Z"
   },
   "contributions": {
     "year": 2026,
-    "totalContributions": 5510,
-    "commits": 4736,
+    "totalContributions": 5512,
+    "commits": 4738,
     "issues": 47,
     "pullRequests": 17,
     "pullRequestReviews": 0,
     "repositories": 53,
     "restricted": 657,
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-03T19:38:41.478Z"
+    "to": "2026-12-05T01:03:56.637Z"
   },
   "languages": [
     {
@@ -95,13 +95,13 @@
       "url": "https://github.com/tbdavid2019/ai-hedge-fund-API",
       "description": "如果把幾位股神做成AI 開一家投資公司會如何？世界級分析師一起分析個股 https://hedgeapi.afpicapital.com/skill.md",
       "language": "Python",
-      "stars": 63,
+      "stars": 64,
       "forks": 27,
       "openIssues": 2,
       "pushedAt": "2026-11-14T11:50:40Z",
       "archived": false,
       "fork": false,
-      "score": 306
+      "score": 310
     },
     {
       "name": "openclaw-docs-skill",
@@ -112,7 +112,7 @@
       "stars": 33,
       "forks": 7,
       "openIssues": 0,
-      "pushedAt": "2026-12-03T03:20:42Z",
+      "pushedAt": "2026-12-04T04:55:06Z",
       "archived": false,
       "fork": false,
       "score": 146
