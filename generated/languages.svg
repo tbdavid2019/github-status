@@ -30,14 +30,14 @@
             <text x="28" y="122" class="label" >TypeScript</text>
             
     <rect x="185" y="112" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="112" width="52.60" height="8" rx="4" fill="#0969da"/>
+    <rect x="185" y="112" width="52.63" height="8" rx="4" fill="#0969da"/>
             <text x="490" y="122" class="small" >18.1%</text>
           
 
             <text x="28" y="151" class="label" >Python</text>
             
     <rect x="185" y="141" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="141" width="20.62" height="8" rx="4" fill="#0969da"/>
+    <rect x="185" y="141" width="20.61" height="8" rx="4" fill="#0969da"/>
             <text x="490" y="151" class="small" >7.1%</text>
           
 
@@ -51,14 +51,14 @@
             <text x="28" y="209" class="label" >Go</text>
             
     <rect x="185" y="199" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="199" width="14.81" height="8" rx="4" fill="#0969da"/>
+    <rect x="185" y="199" width="14.80" height="8" rx="4" fill="#0969da"/>
             <text x="490" y="209" class="small" >5.1%</text>
           
 
             <text x="28" y="238" class="label" >Fluent</text>
             
     <rect x="185" y="228" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="228" width="12.95" height="8" rx="4" fill="#0969da"/>
+    <rect x="185" y="228" width="12.94" height="8" rx="4" fill="#0969da"/>
             <text x="490" y="238" class="small" >4.5%</text>
           
 
@@ -72,7 +72,7 @@
             <text x="28" y="296" class="label" >Vue</text>
             
     <rect x="185" y="286" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="286" width="5.36" height="8" rx="4" fill="#0969da"/>
+    <rect x="185" y="286" width="5.35" height="8" rx="4" fill="#0969da"/>
             <text x="490" y="296" class="small" >1.8%</text>
           
   
