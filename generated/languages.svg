@@ -23,22 +23,22 @@
             <text x="28" y="93" class="label" >JavaScript</text>
             
     <rect x="185" y="83" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="83" width="154.76" height="8" rx="4" fill="#0969da"/>
-            <text x="490" y="93" class="small" >53.4%</text>
+    <rect x="185" y="83" width="153.25" height="8" rx="4" fill="#0969da"/>
+            <text x="490" y="93" class="small" >52.8%</text>
           
 
             <text x="28" y="122" class="label" >TypeScript</text>
             
     <rect x="185" y="112" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="112" width="52.63" height="8" rx="4" fill="#0969da"/>
-            <text x="490" y="122" class="small" >18.1%</text>
+    <rect x="185" y="112" width="52.05" height="8" rx="4" fill="#0969da"/>
+            <text x="490" y="122" class="small" >17.9%</text>
           
 
             <text x="28" y="151" class="label" >Python</text>
             
     <rect x="185" y="141" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="141" width="20.61" height="8" rx="4" fill="#0969da"/>
-            <text x="490" y="151" class="small" >7.1%</text>
+    <rect x="185" y="141" width="23.22" height="8" rx="4" fill="#0969da"/>
+            <text x="490" y="151" class="small" >8.0%</text>
           
 
             <text x="28" y="180" class="label" >HTML</text>
@@ -51,28 +51,28 @@
             <text x="28" y="209" class="label" >Go</text>
             
     <rect x="185" y="199" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="199" width="14.80" height="8" rx="4" fill="#0969da"/>
-            <text x="490" y="209" class="small" >5.1%</text>
+    <rect x="185" y="199" width="14.64" height="8" rx="4" fill="#0969da"/>
+            <text x="490" y="209" class="small" >5.0%</text>
           
 
             <text x="28" y="238" class="label" >Fluent</text>
             
     <rect x="185" y="228" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="228" width="12.94" height="8" rx="4" fill="#0969da"/>
-            <text x="490" y="238" class="small" >4.5%</text>
+    <rect x="185" y="228" width="12.80" height="8" rx="4" fill="#0969da"/>
+            <text x="490" y="238" class="small" >4.4%</text>
           
 
             <text x="28" y="267" class="label" >CSS</text>
             
     <rect x="185" y="257" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="257" width="6.05" height="8" rx="4" fill="#0969da"/>
+    <rect x="185" y="257" width="5.98" height="8" rx="4" fill="#0969da"/>
             <text x="490" y="267" class="small" >2.1%</text>
           
 
             <text x="28" y="296" class="label" >Vue</text>
             
     <rect x="185" y="286" width="290" height="8" rx="4" fill="#eaeef2"/>
-    <rect x="185" y="286" width="5.35" height="8" rx="4" fill="#0969da"/>
+    <rect x="185" y="286" width="5.29" height="8" rx="4" fill="#0969da"/>
             <text x="490" y="296" class="small" >1.8%</text>
           
   
