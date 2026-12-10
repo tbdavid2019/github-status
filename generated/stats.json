@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:49:04.714Z",
+  "generatedAt": "2026-12-10T07:41:50.616Z",
   "owner": {
     "login": "tbdavid2019",
     "id": 56015064,
@@ -12,7 +12,7 @@
     "profileUrl": "https://github.com/tbdavid2019",
     "avatarUrl": "https://avatars.githubusercontent.com/u/56015064?v=4",
     "createdAt": "2019-10-01T05:42:35Z",
-    "followers": 26,
+    "followers": 27,
     "following": 7,
     "publicRepos": 161,
     "publicGists": 0
@@ -27,65 +27,65 @@
     "archivedRepoCount": 0
   },
   "totals": {
-    "stars": 230,
+    "stars": 231,
     "forks": 61,
-    "watchers": 230,
-    "openIssues": 21,
-    "sizeKB": 3063407,
-    "latestPushAt": "2026-12-08T15:05:19.000Z"
+    "watchers": 231,
+    "openIssues": 17,
+    "sizeKB": 3032521,
+    "latestPushAt": "2026-12-10T07:21:01.000Z"
   },
   "contributions": {
     "year": 2026,
-    "totalContributions": 5382,
-    "commits": 4694,
+    "totalContributions": 5413,
+    "commits": 4725,
     "issues": 48,
     "pullRequests": 18,
     "pullRequestReviews": 0,
     "repositories": 54,
     "restricted": 568,
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-09T03:49:03.823Z"
+    "to": "2026-12-10T07:41:49.859Z"
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 54749442,
-      "percent": 52.84490578265353
+      "bytes": 54777494,
+      "percent": 52.83131310703574
     },
     {
       "name": "TypeScript",
       "bytes": 18595503,
-      "percent": 17.948632316947652
+      "percent": 17.934826324399257
     },
     {
       "name": "Python",
-      "bytes": 8294828,
-      "percent": 8.006280760693715
+      "bytes": 8338649,
+      "percent": 8.042386462744542
     },
     {
       "name": "HTML",
-      "bytes": 5565265,
-      "percent": 5.3716694424118385
+      "bytes": 5573010,
+      "percent": 5.375007411960854
     },
     {
       "name": "Go",
       "bytes": 5228955,
-      "percent": 5.047058457997345
+      "percent": 5.043176287465799
     },
     {
       "name": "Fluent",
       "bytes": 4572086,
-      "percent": 4.41303956851632
+      "percent": 4.409645081943592
     },
     {
       "name": "CSS",
       "bytes": 2137555,
-      "percent": 2.0631971478401545
+      "percent": 2.061610147563701
     },
     {
       "name": "Vue",
       "bytes": 1891381,
-      "percent": 1.825586656099637
+      "percent": 1.8241824245500964
     }
   ],
   "topRepos": [
@@ -98,7 +98,7 @@
       "stars": 64,
       "forks": 27,
       "openIssues": 2,
-      "pushedAt": "2026-11-14T11:50:40Z",
+      "pushedAt": "2026-12-09T06:17:09Z",
       "archived": false,
       "fork": false,
       "score": 310
@@ -112,7 +112,7 @@
       "stars": 33,
       "forks": 7,
       "openIssues": 0,
-      "pushedAt": "2026-12-08T15:04:51Z",
+      "pushedAt": "2026-12-10T06:07:49Z",
       "archived": false,
       "fork": false,
       "score": 146
@@ -123,13 +123,13 @@
       "url": "https://github.com/tbdavid2019/fonts-TW",
       "description": "看電子書專用的字體, 台灣用語簡繁體自轉。只要下載這個字型檔，安裝好字型，將編輯器的字型設定使用888字體，所有的簡體中文自動顯示為繁體。  不需要額外的設定，只要下載字型、安裝字型 & 選擇該字型顯示即可。  連在 Windows 內附的記事本都可以用 ",
       "language": "CSS",
-      "stars": 28,
+      "stars": 29,
       "forks": 2,
       "openIssues": 0,
       "pushedAt": "2026-11-15T02:58:13Z",
       "archived": false,
       "fork": false,
-      "score": 116
+      "score": 120
     },
     {
       "name": "ClawDashboard2",
@@ -154,7 +154,7 @@
       "stars": 14,
       "forks": 2,
       "openIssues": 0,
-      "pushedAt": "2026-12-08T10:09:21Z",
+      "pushedAt": "2026-12-10T06:45:41Z",
       "archived": false,
       "fork": false,
       "score": 60
