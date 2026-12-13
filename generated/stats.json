@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:45:11.852Z",
+  "generatedAt": "2026-12-13T07:36:58.136Z",
   "owner": {
     "login": "tbdavid2019",
     "id": 56015064,
@@ -27,65 +27,65 @@
     "archivedRepoCount": 0
   },
   "totals": {
-    "stars": 231,
-    "forks": 61,
-    "watchers": 231,
+    "stars": 232,
+    "forks": 60,
+    "watchers": 232,
     "openIssues": 6,
-    "sizeKB": 3039217,
-    "latestPushAt": "2026-12-12T08:48:08.000Z"
+    "sizeKB": 3021814,
+    "latestPushAt": "2026-12-13T07:28:12.000Z"
   },
   "contributions": {
     "year": 2026,
-    "totalContributions": 5451,
-    "commits": 4761,
+    "totalContributions": 5493,
+    "commits": 4802,
     "issues": 48,
-    "pullRequests": 18,
+    "pullRequests": 19,
     "pullRequestReviews": 0,
     "repositories": 54,
     "restricted": 570,
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-12T09:45:11.399Z"
+    "to": "2026-12-13T07:36:57.633Z"
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 54775700,
-      "percent": 52.80374162868951
+      "bytes": 54996769,
+      "percent": 52.1751766643799
     },
     {
       "name": "TypeScript",
-      "bytes": 18595503,
-      "percent": 17.926053630853108
+      "bytes": 18599316,
+      "percent": 17.64508380731653
     },
     {
       "name": "Python",
-      "bytes": 8382108,
-      "percent": 8.08034703592599
+      "bytes": 9589962,
+      "percent": 9.097951946135053
     },
     {
       "name": "HTML",
-      "bytes": 5573010,
-      "percent": 5.372378265071974
+      "bytes": 5711780,
+      "percent": 5.418738882061814
     },
     {
       "name": "Go",
-      "bytes": 5228955,
-      "percent": 5.040709453426322
+      "bytes": 5330865,
+      "percent": 5.057366609099519
     },
     {
       "name": "Fluent",
       "bytes": 4572086,
-      "percent": 4.407488135215953
+      "percent": 4.337516532557359
     },
     {
       "name": "CSS",
       "bytes": 2145981,
-      "percent": 2.0687243844273415
+      "percent": 2.035882104154203
     },
     {
       "name": "Vue",
       "bytes": 1891381,
-      "percent": 1.823290138609135
+      "percent": 1.794344278927577
     }
   ],
   "topRepos": [
@@ -96,12 +96,12 @@
       "description": "如果把幾位股神做成AI 開一家投資公司會如何？世界級分析師一起分析個股 https://hedgeapi.afpicapital.com/skill.md",
       "language": "Python",
       "stars": 64,
-      "forks": 27,
+      "forks": 26,
       "openIssues": 2,
       "pushedAt": "2026-12-09T06:17:09Z",
       "archived": false,
       "fork": false,
-      "score": 310
+      "score": 308
     },
     {
       "name": "openclaw-docs-skill",
@@ -112,7 +112,7 @@
       "stars": 33,
       "forks": 7,
       "openIssues": 1,
-      "pushedAt": "2026-12-11T20:20:35Z",
+      "pushedAt": "2026-12-12T19:10:00Z",
       "archived": false,
       "fork": false,
       "score": 146
@@ -154,7 +154,7 @@
       "stars": 14,
       "forks": 2,
       "openIssues": 0,
-      "pushedAt": "2026-12-11T08:21:13Z",
+      "pushedAt": "2026-12-12T21:06:22Z",
       "archived": false,
       "fork": false,
       "score": 60
