@@ -39,10 +39,13 @@ export async function listOwnerRepositories(account, { token = "" } = {}) {
   return repos.filter((repo) => repo?.owner?.login && isSameLogin(repo.owner.login, login));
 }
 
-export function filterRepositories(repos, { includeForks = false, includeArchived = true } = {}) {
+export function filterRepositories(repos, { includeForks = true, includeArchived = true, excludeRepos = [] } = {}) {
+  const excluded = new Set(excludeRepos.map((name) => String(name).trim().toLowerCase()).filter(Boolean));
   return repos.filter((repo) => {
     if (!includeForks && repo.fork) return false;
     if (!includeArchived && repo.archived) return false;
+    if (excluded.has(String(repo.name).toLowerCase())) return false;
+    if (excluded.has(String(repo.full_name).toLowerCase())) return false;
     return !repo.disabled;
   });
 }
@@ -55,27 +58,41 @@ async function getRepositoryLanguages(owner, repoName, { token = "" } = {}) {
   return data || {};
 }
 
-export async function collectLanguageBytes(repos, { token = "", maxRepos = 100 } = {}) {
+export async function collectLanguageBytes(
+  repos,
+  { token = "", maxRepos = 0, concurrency = 8, excludeLanguages = ["Fluent"] } = {},
+) {
+  const excluded = new Set(excludeLanguages.map((name) => String(name).trim().toLowerCase()).filter(Boolean));
   const languageBytes = new Map();
-  const selectedRepos = repos
+  const sortedRepos = repos
     .filter((repo) => repo.language || repo.size > 0)
     .sort((a, b) => {
       const aTime = new Date(a.pushed_at || a.updated_at || a.created_at || 0).getTime();
       const bTime = new Date(b.pushed_at || b.updated_at || b.created_at || 0).getTime();
       return bTime - aTime;
-    })
-    .slice(0, maxRepos);
+    });
+  // maxRepos = 0 means all repositories.
+  const selectedRepos = maxRepos > 0 ? sortedRepos.slice(0, maxRepos) : sortedRepos;
 
-  for (const repo of selectedRepos) {
-    try {
-      const languages = await getRepositoryLanguages(repo.owner.login, repo.name, { token });
-      for (const [language, bytes] of Object.entries(languages)) {
-        languageBytes.set(language, (languageBytes.get(language) || 0) + Number(bytes || 0));
+  let nextIndex = 0;
+  async function worker() {
+    while (nextIndex < selectedRepos.length) {
+      const repo = selectedRepos[nextIndex];
+      nextIndex += 1;
+      try {
+        const languages = await getRepositoryLanguages(repo.owner.login, repo.name, { token });
+        for (const [language, bytes] of Object.entries(languages)) {
+          if (excluded.has(language.toLowerCase())) continue;
+          languageBytes.set(language, (languageBytes.get(language) || 0) + Number(bytes || 0));
+        }
+      } catch (error) {
+        console.warn(`Warning: failed to fetch languages for ${repo.full_name}: ${error.message}`);
       }
-    } catch (error) {
-      console.warn(`Warning: failed to fetch languages for ${repo.full_name}: ${error.message}`);
     }
   }
+
+  const workerCount = Math.max(1, Math.min(concurrency, selectedRepos.length || 1));
+  await Promise.all(Array.from({ length: workerCount }, () => worker()));
 
   return Object.fromEntries(languageBytes.entries());
 }

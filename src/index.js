@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { getConfig } from "./env.js";
 import {
@@ -9,6 +9,7 @@ import {
   listOwnerRepositories,
 } from "./github.js";
 import { aggregateStats } from "./stats.js";
+import { stabilizeStats, statsUnchanged } from "./stable.js";
 import { renderLanguagesCard, renderStatsCard, renderTopReposCard } from "./render/cards.js";
 import { renderAnimatedStatusGif } from "./render/gif.js";
 
@@ -40,11 +41,14 @@ async function main() {
   const selectedRepos = filterRepositories(allOwnedRepos, {
     includeForks: config.includeForks,
     includeArchived: config.includeArchived,
+    excludeRepos: config.excludeRepos,
   });
 
   const languageBytes = await collectLanguageBytes(selectedRepos, {
     token: config.token,
     maxRepos: config.maxLanguageRepos,
+    concurrency: config.languageConcurrency,
+    excludeLanguages: config.excludeLanguages,
   });
 
   const contributions = await getCurrentYearContributions(account, {
@@ -52,7 +56,17 @@ async function main() {
     allowFailure: config.allowGraphqlFailure,
   });
 
-  const stats = aggregateStats(account, allOwnedRepos, selectedRepos, languageBytes, contributions, config);
+  const freshStats = aggregateStats(account, allOwnedRepos, selectedRepos, languageBytes, contributions, config);
+  let previousStats = null;
+  try {
+    previousStats = JSON.parse(await readFile(join(config.outputDir, "stats.json"), "utf8"));
+  } catch {
+    previousStats = null;
+  }
+  const stats = stabilizeStats(previousStats, freshStats);
+  if (statsUnchanged(previousStats, freshStats)) {
+    console.log("Stats unchanged (timestamps aside); keeping previous generated files as-is.");
+  }
   await writeOutputFiles(config.outputDir, stats);
 
   console.log(`Wrote stats for ${stats.owner.login}.`);

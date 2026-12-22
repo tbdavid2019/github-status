@@ -76,3 +76,13 @@ test("renderAnimatedStatusGif returns animated GIF bytes", async () => {
 test("renderAnimatedStatusGif uses completed stats as the first GIF frame", () => {
   assert.deepEqual(statusGifAnimationProgress(4), [1, 0, 1 / 3, 2 / 3, 1]);
 });
+
+test("truncate cuts CJK text by display width with an ellipsis", async () => {
+  const { displayWidth, truncate } = await import("../src/render/svg.js");
+  const long = "將編輯器的字型設定改成你喜歡的等寬字型並且同步到所有裝置上使用";
+  const cut = truncate(long, 40);
+  assert.ok(displayWidth(cut) <= 40);
+  assert.ok(cut.endsWith("…"));
+  assert.equal(truncate("short", 80), "short");
+  assert.equal(displayWidth("中文ab"), 6);
+});

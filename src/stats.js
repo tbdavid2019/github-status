@@ -10,10 +10,11 @@ function maxDate(values) {
   return new Date(Math.max(...timestamps)).toISOString();
 }
 
-function languagePercentages(languageBytes, count) {
+function languagePercentages(languageBytes, count, excludeLanguages = []) {
+  const excluded = new Set(excludeLanguages.map((n) => String(n).trim().toLowerCase()).filter(Boolean));
   const entries = Object.entries(languageBytes || {})
     .map(([name, bytes]) => ({ name, bytes: Number(bytes || 0) }))
-    .filter((item) => item.bytes > 0)
+    .filter((item) => item.bytes > 0 && !excluded.has(item.name.toLowerCase()))
     .sort((a, b) => b.bytes - a.bytes);
 
   const totalBytes = entries.reduce((total, item) => total + item.bytes, 0);
@@ -94,7 +95,7 @@ export function aggregateStats(account, allOwnedRepos, selectedRepos, languageBy
       latestPushAt: maxDate(selectedRepos.map((repo) => repo.pushed_at)),
     },
     contributions,
-    languages: languagePercentages(languageBytes, topLanguageCount),
+    languages: languagePercentages(languageBytes, topLanguageCount, options.excludeLanguages),
     topRepos: topRepositories(selectedRepos, topRepoCount),
   };
 }

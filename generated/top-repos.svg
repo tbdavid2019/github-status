@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="560" height="422" viewBox="0 0 560 422" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DAVID TB&apos;s Top Repositories">
+<svg width="560" height="488" viewBox="0 0 560 488" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DAVID TB&apos;s Top Repositories">
   <title>DAVID TB&apos;s Top Repositories</title>
   <style>
     .title { font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #0969da; }
@@ -15,39 +15,45 @@
     .repo { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #0969da; }
     .desc { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #57606a; }
   </style>
-  <rect x="0.5" y="0.5" width="559" height="421" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="0.5" y="0.5" width="559" height="487" rx="12" fill="#ffffff" stroke="#d0d7de"/>
   
     <text x="28" y="38" class="title" >DAVID TB&apos;s Top Repositories</text>
     <text x="28" y="60" class="subtitle" >Ranked by stars, forks, watchers, and recent activity</text>
     
-            <text x="28" y="100" class="repo" >ai-hedge-fund-API</text>
-            <text x="28" y="121" class="desc" >如果把幾位股神做成AI 開一家投資公司會如何？世界級分析師一起分析個股 https://hedgeapi.afpicapital.com/sk…</text>
-            <text x="28" y="139" class="small" >Python · ★ 64 · ⑂ 26 · active</text>
+            
+            <text x="28" y="102" class="repo" >ai-hedge-fund-API</text>
+            <text x="28" y="124" class="desc" >如果把幾位股神做成AI 開一家投資公司會如何？世界級分析師一起分析個股 https://hed…</text>
+            <text x="28" y="144" class="small" >Python · ★ 64 · ⑂ 26 · active</text>
           
 
-            <text x="28" y="155" class="repo" >openclaw-docs-skill</text>
-            <text x="28" y="176" class="desc" >npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症處理的能力。Th…</text>
-            <text x="28" y="194" class="small" >Python · ★ 33 · ⑂ 7 · active</text>
+            <line x1="28" y1="146" x2="532" y2="146" stroke="#eaeef2" stroke-width="1"/>
+            <text x="28" y="168" class="repo" >openclaw-docs-skill</text>
+            <text x="28" y="190" class="desc" >npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症…</text>
+            <text x="28" y="210" class="small" >Python · ★ 33 · ⑂ 7 · active</text>
           
 
-            <text x="28" y="210" class="repo" >fonts-TW</text>
-            <text x="28" y="231" class="desc" >看電子書專用的字體, 台灣用語簡繁體自轉。只要下載這個字型檔，安裝好字型，將編輯器的字型設定使用888字體，所有的簡體中文自動顯示為繁體。  …</text>
-            <text x="28" y="249" class="small" >CSS · ★ 30 · ⑂ 2 · active</text>
+            <line x1="28" y1="212" x2="532" y2="212" stroke="#eaeef2" stroke-width="1"/>
+            <text x="28" y="234" class="repo" >fonts-TW</text>
+            <text x="28" y="256" class="desc" >看電子書專用的字體, 台灣用語簡繁體自轉。只要下載這個字型檔，安裝好字型，將編輯…</text>
+            <text x="28" y="276" class="small" >CSS · ★ 30 · ⑂ 2 · active</text>
           
 
-            <text x="28" y="265" class="repo" >ClawDashboard2</text>
-            <text x="28" y="286" class="desc" >openclaw dashboard 龍蝦儀表板 2代</text>
-            <text x="28" y="304" class="small" >HTML · ★ 18 · ⑂ 1 · active</text>
+            <line x1="28" y1="278" x2="532" y2="278" stroke="#eaeef2" stroke-width="1"/>
+            <text x="28" y="300" class="repo" >moobook-888-launcher</text>
+            <text x="28" y="322" class="desc" >MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 &amp; E-Ink 閱讀桌面</text>
+            <text x="28" y="342" class="small" >Kotlin · ★ 21 · ⑂ 1 · active</text>
           
 
-            <text x="28" y="320" class="repo" >888wiki</text>
-            <text x="28" y="341" class="desc" >A Markdown wiki that can be installed on Cloudflare Worker, supporting …</text>
-            <text x="28" y="359" class="small" >JavaScript · ★ 14 · ⑂ 2 · active</text>
+            <line x1="28" y1="344" x2="532" y2="344" stroke="#eaeef2" stroke-width="1"/>
+            <text x="28" y="366" class="repo" >ClawDashboard2</text>
+            <text x="28" y="388" class="desc" >openclaw dashboard 龍蝦儀表板 2代</text>
+            <text x="28" y="408" class="small" >HTML · ★ 18 · ⑂ 1 · active</text>
           
 
-            <text x="28" y="375" class="repo" >telegram-bot-stock2</text>
-            <text x="28" y="396" class="desc" >美股台股機器人 可以查詢個股資訊 預測個股未來。示範帳號如下，歡迎使用 t.me/oli_billion_bot</text>
-            <text x="28" y="414" class="small" >Python · ★ 12 · ⑂ 3 · active</text>
+            <line x1="28" y1="410" x2="532" y2="410" stroke="#eaeef2" stroke-width="1"/>
+            <text x="28" y="432" class="repo" >888wiki</text>
+            <text x="28" y="454" class="desc" >A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL an…</text>
+            <text x="28" y="474" class="small" >JavaScript · ★ 14 · ⑂ 2 · active</text>
           
   
 </svg>

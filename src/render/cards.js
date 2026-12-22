@@ -136,7 +136,7 @@ export function renderLanguagesCard(stats) {
         .map((language, index) => {
           const y = 93 + index * rowHeight;
           return `
-            ${text(28, y, truncate(language.name, 22), "label")}
+            ${text(28, y, truncate(language.name, 20), "label")}
             ${progressBar({ x: 185, y: y - 10, width: 290, percent: language.percent })}
             ${text(490, y, `${language.percent.toFixed(1)}%`, "small")}
           `;
@@ -155,7 +155,7 @@ export function renderLanguagesCard(stats) {
 
 export function renderTopReposCard(stats) {
   const width = 560;
-  const rowHeight = 55;
+  const rowHeight = 66;
   const height = 92 + Math.max(1, stats.topRepos.length) * rowHeight;
   const ownerName = stats.owner.displayName || stats.owner.login;
   const title = `${ownerName}'s Top Repositories`;
@@ -164,17 +164,22 @@ export function renderTopReposCard(stats) {
   const rows = stats.topRepos.length
     ? stats.topRepos
         .map((repo, index) => {
-          const y = 100 + index * rowHeight;
+          const y = 102 + index * rowHeight;
           const badges = [
             repo.language ? repo.language : "Unknown",
             `★ ${formatNumber(repo.stars)}`,
             `⑂ ${formatNumber(repo.forks)}`,
             repo.archived ? "archived" : "active",
           ].join(" · ");
+          const separator =
+            index > 0
+              ? `<line x1="28" y1="${y - 22}" x2="${width - 28}" y2="${y - 22}" stroke="#eaeef2" stroke-width="1"/>`
+              : "";
           return `
-            ${text(28, y, truncate(repo.name, 36), "repo")}
-            ${text(28, y + 21, truncate(repo.description || badges, 72), "desc")}
-            ${text(28, y + 39, badges, "small")}
+            ${separator}
+            ${text(28, y, truncate(repo.name, 58), "repo")}
+            ${text(28, y + 22, truncate(repo.description || badges, 80), "desc")}
+            ${text(28, y + 42, badges, "small")}
           `;
         })
         .join("\n")

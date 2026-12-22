@@ -26,15 +26,16 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      # This copy publishes stats for the tbdavid2019 GitHub account.
-      TARGET_LOGIN: tbdavid2019
+      # No TARGET_LOGIN: cards are generated for the repository owner,
+      # so a fork automatically publishes its own owner's stats.
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       OUTPUT_DIR: generated
-      INCLUDE_FORKS: "false"
+      INCLUDE_FORKS: "true"
       INCLUDE_ARCHIVED: "true"
-      MAX_LANGUAGE_REPOS: "100"
+      MAX_LANGUAGE_REPOS: "0"
       TOP_LANGUAGE_COUNT: "8"
       TOP_REPO_COUNT: "6"
+      EXCLUDE_LANGUAGES: "Fluent"
 
     steps:
       - name: Checkout repository

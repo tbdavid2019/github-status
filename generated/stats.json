@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:47:45.303Z",
+  "generatedAt": "2026-12-22T06:19:20.788Z",
   "owner": {
     "login": "tbdavid2019",
     "id": 56015064,
@@ -18,74 +18,74 @@
     "publicGists": 0
   },
   "repositoryPolicy": {
-    "includeForks": false,
+    "includeForks": true,
     "includeArchived": true,
-    "selectedRepoCount": 137,
+    "selectedRepoCount": 163,
     "allOwnedRepoCount": 163,
     "sourceRepoCount": 137,
     "forkedRepoCount": 26,
     "archivedRepoCount": 0
   },
   "totals": {
-    "stars": 231,
-    "forks": 59,
-    "watchers": 231,
-    "openIssues": 12,
-    "sizeKB": 3126722,
-    "latestPushAt": "2026-12-21T23:33:49.000Z"
+    "stars": 252,
+    "forks": 60,
+    "watchers": 252,
+    "openIssues": 8,
+    "sizeKB": 4257893,
+    "latestPushAt": "2026-12-22T05:53:06.000Z"
   },
   "contributions": {
     "year": 2026,
-    "totalContributions": 5812,
-    "commits": 4688,
+    "totalContributions": 5824,
+    "commits": 4700,
     "issues": 48,
     "pullRequests": 19,
     "pullRequestReviews": 0,
     "repositories": 57,
     "restricted": 1000,
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-22T00:47:44.671Z"
+    "to": "2026-12-22T06:19:20.079Z"
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 54779323,
-      "percent": 54.62011900812108
+      "bytes": 75095876,
+      "percent": 40.78154371214039
     },
     {
       "name": "TypeScript",
-      "bytes": 18895531,
-      "percent": 18.840615316506213
+      "bytes": 67840561,
+      "percent": 36.84147454219226
     },
     {
       "name": "Go",
-      "bytes": 5394840,
-      "percent": 5.379161090212304
+      "bytes": 12465407,
+      "percent": 6.769460155976086
     },
     {
       "name": "Python",
-      "bytes": 5060777,
-      "percent": 5.046068970468327
+      "bytes": 7667368,
+      "percent": 4.163838547526451
     },
     {
       "name": "HTML",
-      "bytes": 4822345,
-      "percent": 4.808329920364617
-    },
-    {
-      "name": "Fluent",
-      "bytes": 4572086,
-      "percent": 4.5587982428217355
-    },
-    {
-      "name": "CSS",
-      "bytes": 2169611,
-      "percent": 2.1633055052784895
+      "bytes": 6081780,
+      "percent": 3.302769607716157
     },
     {
       "name": "Vue",
-      "bytes": 2007235,
-      "percent": 2.001401415224973
+      "bytes": 3948734,
+      "percent": 2.1443982919729834
+    },
+    {
+      "name": "CSS",
+      "bytes": 3727577,
+      "percent": 2.024296838429172
+    },
+    {
+      "name": "PHP",
+      "bytes": 3244282,
+      "percent": 1.7618388018738904
     }
   ],
   "topRepos": [
@@ -132,6 +132,20 @@
       "score": 124
     },
     {
+      "name": "moobook-888-launcher",
+      "fullName": "tbdavid2019/moobook-888-launcher",
+      "url": "https://github.com/tbdavid2019/moobook-888-launcher",
+      "description": "MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面",
+      "language": "Kotlin",
+      "stars": 21,
+      "forks": 1,
+      "openIssues": 0,
+      "pushedAt": "2026-12-22T05:17:35Z",
+      "archived": false,
+      "fork": true,
+      "score": 86
+    },
+    {
       "name": "ClawDashboard2",
       "fullName": "tbdavid2019/ClawDashboard2",
       "url": "https://github.com/tbdavid2019/ClawDashboard2",
@@ -158,20 +172,6 @@
       "archived": false,
       "fork": false,
       "score": 60
-    },
-    {
-      "name": "telegram-bot-stock2",
-      "fullName": "tbdavid2019/telegram-bot-stock2",
-      "url": "https://github.com/tbdavid2019/telegram-bot-stock2",
-      "description": "美股台股機器人 可以查詢個股資訊 預測個股未來。示範帳號如下，歡迎使用 t.me/oli_billion_bot",
-      "language": "Python",
-      "stars": 12,
-      "forks": 3,
-      "openIssues": 0,
-      "pushedAt": "2026-12-20T11:52:20Z",
-      "archived": false,
-      "fork": false,
-      "score": 54
     }
   ]
 }

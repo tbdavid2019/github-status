@@ -63,10 +63,40 @@ export function metricCell({ x, y, label, value }) {
     ${text(x, y + 25, value, "value")}`;
 }
 
-export function truncate(value, maxLength) {
-  const textValue = String(value ?? "");
-  if (textValue.length <= maxLength) return textValue;
-  return `${textValue.slice(0, Math.max(0, maxLength - 1))}…`;
+// Display width in half-width units: CJK / fullwidth / emoji count as 2.
+export function displayWidth(value) {
+  let width = 0;
+  for (const char of String(value ?? "")) {
+    const code = char.codePointAt(0);
+    const wide =
+      (code >= 0x1100 && code <= 0x115f) ||
+      (code >= 0x2e80 && code <= 0xa4cf) ||
+      (code >= 0xac00 && code <= 0xd7a3) ||
+      (code >= 0xf900 && code <= 0xfaff) ||
+      (code >= 0xfe30 && code <= 0xfe6f) ||
+      (code >= 0xff00 && code <= 0xff60) ||
+      (code >= 0xffe0 && code <= 0xffe6) ||
+      (code >= 0x1f300 && code <= 0x1faff) ||
+      (code >= 0x20000 && code <= 0x3fffd);
+    width += wide ? 2 : 1;
+  }
+  return width;
+}
+
+// Truncate by display width (not character count) so CJK text
+// does not overflow the card. maxWidth is in half-width units.
+export function truncate(value, maxWidth) {
+  const textValue = String(value ?? "").replace(/\s+/g, " ").trim();
+  if (displayWidth(textValue) <= maxWidth) return textValue;
+  let result = "";
+  let width = 0;
+  for (const char of textValue) {
+    const charWidth = displayWidth(char);
+    if (width + charWidth > maxWidth - 1) break;
+    result += char;
+    width += charWidth;
+  }
+  return `${result.trimEnd()}…`;
 }
 
 export function progressBar({ x, y, width, percent }) {

@@ -10,7 +10,7 @@
   "scripts": {
     "generate": "node src/index.js",
     "test": "node --test",
-    "check": "node --check src/index.js && node --check src/env.js && node --check src/github.js && node --check src/http.js && node --check src/stats.js && node --check src/render/cards.js && node --check src/render/gif.js && node --check src/render/svg.js"
+    "check": "node --check src/index.js && node --check src/env.js && node --check src/github.js && node --check src/http.js && node --check src/stats.js && node --check src/stable.js && node --check src/render/cards.js && node --check src/render/gif.js && node --check src/render/svg.js"
   },
   "license": "AGPL-3.0",
   "dependencies": {

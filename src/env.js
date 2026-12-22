@@ -1,6 +1,5 @@
 import { resolve } from "node:path";
 
-const DEFAULT_TARGET_LOGIN = "tbdavid2019";
 
 function readBoolean(name, fallback) {
   const raw = process.env[name];
@@ -21,6 +20,12 @@ function readInteger(name, fallback, { min = 0, max = Number.MAX_SAFE_INTEGER } 
   return value;
 }
 
+function readList(name, fallback = []) {
+  const raw = process.env[name];
+  if (raw == null) return [...fallback];
+  return raw.split(",").map((v) => v.trim()).filter(Boolean);
+}
+
 function readOwnerFromRepository(repository) {
   if (!repository) return "";
   const [owner] = String(repository).split("/");
@@ -32,7 +37,10 @@ export function getConfig() {
     process.env.TARGET_LOGIN ||
     process.env.GITHUB_REPOSITORY_OWNER ||
     readOwnerFromRepository(process.env.GITHUB_REPOSITORY) ||
-    DEFAULT_TARGET_LOGIN;
+    "";
+  if (!targetLogin) {
+    throw new Error("Set TARGET_LOGIN, or run in GitHub Actions so the repository owner can be detected.");
+  }
 
   const token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || "";
 
@@ -40,9 +48,13 @@ export function getConfig() {
     targetLogin,
     token,
     outputDir: resolve(process.cwd(), process.env.OUTPUT_DIR || "generated"),
-    includeForks: readBoolean("INCLUDE_FORKS", false),
+    includeForks: readBoolean("INCLUDE_FORKS", true),
     includeArchived: readBoolean("INCLUDE_ARCHIVED", true),
-    maxLanguageRepos: readInteger("MAX_LANGUAGE_REPOS", 100, { min: 0, max: 500 }),
+    // 0 means every selected repository.
+    maxLanguageRepos: readInteger("MAX_LANGUAGE_REPOS", 0, { min: 0, max: 5000 }),
+    languageConcurrency: readInteger("LANGUAGE_CONCURRENCY", 8, { min: 1, max: 32 }),
+    excludeLanguages: readList("EXCLUDE_LANGUAGES", ["Fluent"]),
+    excludeRepos: readList("EXCLUDE_REPOS"),
     topLanguageCount: readInteger("TOP_LANGUAGE_COUNT", 8, { min: 1, max: 20 }),
     topRepoCount: readInteger("TOP_REPO_COUNT", 6, { min: 1, max: 20 }),
     allowGraphqlFailure: readBoolean("ALLOW_GRAPHQL_FAILURE", true),

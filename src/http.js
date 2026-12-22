@@ -47,36 +47,70 @@ export function restUrl(path, params = {}) {
   return url.toString();
 }
 
-export async function fetchJson(url, { token = "", method = "GET", body } = {}) {
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+function retryDelayMs(response, attempt) {
+  const retryAfter = Number(response?.headers?.get?.("retry-after"));
+  if (Number.isFinite(retryAfter) && retryAfter > 0) return Math.min(retryAfter * 1000, 60000);
+  if (response?.status === 429 || response?.status === 403) {
+    const reset = Number(response.headers.get("x-ratelimit-reset"));
+    if (Number.isFinite(reset) && reset > 0) {
+      return Math.min(Math.max(reset * 1000 - Date.now(), 1000), 60000);
+    }
+  }
+  return Math.min(500 * 2 ** attempt, 8000);
+}
+
+export async function fetchJson(
+  url,
+  { token = "", method = "GET", body, retries = 3, fetchImpl = fetch, sleepImpl = sleep } = {},
+) {
   const headers = buildHeaders(token);
   if (body !== undefined) headers["Content-Type"] = "application/json";
 
-  const response = await fetch(url, {
-    method,
-    headers,
-    body: body === undefined ? undefined : JSON.stringify(body),
-  });
-
-  const responseText = await response.text();
-  let data = null;
-  if (responseText) {
+  for (let attempt = 0; ; attempt += 1) {
+    let response;
     try {
-      data = JSON.parse(responseText);
-    } catch {
-      data = responseText;
+      response = await fetchImpl(url, {
+        method,
+        headers,
+        body: body === undefined ? undefined : JSON.stringify(body),
+      });
+    } catch (error) {
+      if (attempt >= retries) throw error;
+      await sleepImpl(retryDelayMs(null, attempt));
+      continue;
     }
-  }
 
-  if (!response.ok) {
-    const message = typeof data === "object" && data && "message" in data ? data.message : responseText;
-    throw new Error(`GitHub API ${method} ${url} failed: ${response.status} ${response.statusText}. ${message}.${describeRateLimit(response)}`);
-  }
+    const responseText = await response.text();
+    let data = null;
+    if (responseText) {
+      try {
+        data = JSON.parse(responseText);
+      } catch {
+        data = responseText;
+      }
+    }
 
-  return {
-    data,
-    nextUrl: parseNextUrl(response.headers.get("link")),
-    headers: response.headers,
-  };
+    if (!response.ok) {
+      const retryable =
+        response.status === 429 ||
+        response.status >= 500 ||
+        (response.status === 403 && response.headers.get("x-ratelimit-remaining") === "0");
+      if (retryable && attempt < retries) {
+        await sleepImpl(retryDelayMs(response, attempt));
+        continue;
+      }
+      const message = typeof data === "object" && data && "message" in data ? data.message : responseText;
+      throw new Error(`GitHub API ${method} ${url} failed: ${response.status} ${response.statusText}. ${message}.${describeRateLimit(response)}`);
+    }
+
+    return {
+      data,
+      nextUrl: parseNextUrl(response.headers.get("link")),
+      headers: response.headers,
+    };
+  }
 }
 
 export async function fetchAllPages(url, { token = "", maxPages = 100 } = {}) {
