@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:04:02.243Z",
+  "generatedAt": "2026-12-25T23:02:54.235Z",
   "owner": {
     "login": "tbdavid2019",
     "id": 56015064,
@@ -28,64 +28,64 @@
   },
   "totals": {
     "stars": 252,
-    "forks": 60,
+    "forks": 61,
     "watchers": 252,
     "openIssues": 7,
-    "sizeKB": 5217802,
-    "latestPushAt": "2026-12-24T13:09:34.000Z"
+    "sizeKB": 5309811,
+    "latestPushAt": "2026-12-25T11:35:16.000Z"
   },
   "contributions": {
     "year": 2026,
-    "totalContributions": 6032,
-    "commits": 4884,
+    "totalContributions": 6086,
+    "commits": 4914,
     "issues": 48,
-    "pullRequests": 30,
+    "pullRequests": 49,
     "pullRequestReviews": 0,
     "repositories": 59,
-    "restricted": 1011,
+    "restricted": 1016,
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-24T23:04:01.663Z"
+    "to": "2026-12-25T23:02:53.749Z"
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 75701591,
-      "percent": 40.85353127426437
+      "bytes": 75707149,
+      "percent": 40.8168038461606
     },
     {
       "name": "TypeScript",
-      "bytes": 68166523,
-      "percent": 36.7871156002304
+      "bytes": 68166038,
+      "percent": 36.75108412834209
     },
     {
       "name": "Go",
       "bytes": 12465407,
-      "percent": 6.727149165477036
+      "percent": 6.720608015255697
     },
     {
       "name": "Python",
-      "bytes": 7734733,
-      "percent": 4.174167971100959
+      "bytes": 7737339,
+      "percent": 4.1715142153120635
     },
     {
       "name": "HTML",
       "bytes": 6083370,
-      "percent": 3.2829844560059724
+      "percent": 3.279792242785659
     },
     {
       "name": "Vue",
       "bytes": 3949804,
-      "percent": 2.131572654017463
+      "percent": 2.1295000172147622
     },
     {
       "name": "CSS",
-      "bytes": 3729507,
-      "percent": 2.0126859799034857
+      "bytes": 3729615,
+      "percent": 2.0107871698708175
     },
     {
       "name": "PHP",
-      "bytes": 3399193,
-      "percent": 1.8344269347358964
+      "bytes": 3399829,
+      "percent": 1.8329861213435519
     }
   ],
   "topRepos": [
@@ -112,7 +112,7 @@
       "stars": 33,
       "forks": 7,
       "openIssues": 1,
-      "pushedAt": "2026-12-24T11:06:12Z",
+      "pushedAt": "2026-12-25T11:16:02Z",
       "archived": false,
       "fork": false,
       "score": 146
@@ -138,12 +138,12 @@
       "description": "MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面",
       "language": "Kotlin",
       "stars": 21,
-      "forks": 1,
+      "forks": 2,
       "openIssues": 0,
-      "pushedAt": "2026-12-22T05:17:35Z",
+      "pushedAt": "2026-12-25T05:51:08Z",
       "archived": false,
       "fork": true,
-      "score": 86
+      "score": 88
     },
     {
       "name": "ClawDashboard2",
@@ -168,7 +168,7 @@
       "stars": 14,
       "forks": 2,
       "openIssues": 0,
-      "pushedAt": "2026-12-24T01:57:22Z",
+      "pushedAt": "2026-12-25T08:21:51Z",
       "archived": false,
       "fork": false,
       "score": 60
