@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:46:01.971Z",
+  "generatedAt": "2026-12-30T23:45:44.437Z",
   "owner": {
     "login": "tbdavid2019",
     "id": 56015064,
@@ -14,78 +14,78 @@
     "createdAt": "2019-10-01T05:42:35Z",
     "followers": 27,
     "following": 7,
-    "publicRepos": 166,
+    "publicRepos": 167,
     "publicGists": 0
   },
   "repositoryPolicy": {
     "includeForks": true,
     "includeArchived": true,
-    "selectedRepoCount": 166,
-    "allOwnedRepoCount": 166,
-    "sourceRepoCount": 140,
+    "selectedRepoCount": 167,
+    "allOwnedRepoCount": 167,
+    "sourceRepoCount": 141,
     "forkedRepoCount": 26,
     "archivedRepoCount": 0
   },
   "totals": {
-    "stars": 255,
+    "stars": 257,
     "forks": 61,
-    "watchers": 255,
-    "openIssues": 9,
-    "sizeKB": 5603852,
-    "latestPushAt": "2026-12-29T15:33:55.000Z"
+    "watchers": 257,
+    "openIssues": 13,
+    "sizeKB": 5759291,
+    "latestPushAt": "2026-12-30T23:19:59.000Z"
   },
   "contributions": {
     "year": 2026,
-    "totalContributions": 6240,
-    "commits": 5065,
+    "totalContributions": 6311,
+    "commits": 5133,
     "issues": 48,
     "pullRequests": 49,
     "pullRequestReviews": 0,
-    "repositories": 60,
-    "restricted": 1018,
+    "repositories": 61,
+    "restricted": 1020,
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-29T23:46:01.378Z"
+    "to": "2026-12-30T23:45:43.860Z"
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 76880152,
-      "percent": 40.607020729785
+      "bytes": 77087233,
+      "percent": 40.62353285103088
     },
     {
       "name": "TypeScript",
-      "bytes": 68505809,
-      "percent": 36.18380991460178
+      "bytes": 68535308,
+      "percent": 36.11682800955535
     },
     {
       "name": "Go",
-      "bytes": 12465407,
-      "percent": 6.584053585822866
+      "bytes": 12470622,
+      "percent": 6.571785012568662
     },
     {
       "name": "Python",
       "bytes": 7978454,
-      "percent": 4.214107783887265
+      "percent": 4.204496329105998
     },
     {
       "name": "HTML",
-      "bytes": 6908296,
-      "percent": 3.64886529984346
+      "bytes": 7044376,
+      "percent": 3.7122546589655583
     },
     {
       "name": "Vue",
-      "bytes": 3960519,
-      "percent": 2.09189072796978
+      "bytes": 3961260,
+      "percent": 2.087510077595788
     },
     {
       "name": "CSS",
       "bytes": 3740211,
-      "percent": 1.9755271244881238
+      "percent": 1.971021380781524
     },
     {
       "name": "PHP",
-      "bytes": 3399829,
-      "percent": 1.7957421140468635
+      "bytes": 3445771,
+      "percent": 1.8158569969119212
     }
   ],
   "topRepos": [
@@ -112,7 +112,7 @@
       "stars": 33,
       "forks": 7,
       "openIssues": 1,
-      "pushedAt": "2026-12-29T11:54:32Z",
+      "pushedAt": "2026-12-30T11:28:26Z",
       "archived": false,
       "fork": false,
       "score": 146
@@ -137,13 +137,13 @@
       "url": "https://github.com/tbdavid2019/moobook-888-launcher",
       "description": "MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面",
       "language": "Kotlin",
-      "stars": 24,
+      "stars": 25,
       "forks": 2,
       "openIssues": 0,
-      "pushedAt": "2026-12-28T21:07:50Z",
+      "pushedAt": "2026-12-30T08:23:39Z",
       "archived": false,
       "fork": true,
-      "score": 100
+      "score": 104
     },
     {
       "name": "ClawDashboard2",
